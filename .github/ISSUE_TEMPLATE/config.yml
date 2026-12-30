@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Installation help and feature ideas
+    url: https://github.com/TinorNoah/calagopus-modpacks/discussions
+    about: Ask for help, suggest a change, or share your test results.
+  - name: Private vulnerability report
+    url: https://github.com/TinorNoah/calagopus-modpacks/security/advisories/new
+    about: Send security-sensitive details directly to the maintainer.

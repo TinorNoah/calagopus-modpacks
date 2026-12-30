@@ -5,7 +5,7 @@ Use Bun for JavaScript dependencies. Run `bun test tools` from the extension che
 ## Build from a checkout
 
 1. Clone this repository. Set `KIT` to the absolute path of your clone.
-2. Follow the [standalone build guide](README.md#building-on-a-standalone-installation), starting with a separate, fresh Panel checkout. Replace the archive preparation command with `bash "$KIT/tools/prepare-standalone.sh" "$KIT"`. The helper copies source files, so edits after that step need to be copied into the build checkout.
+2. Follow the [standalone build guide](README.md#manual-preparation), starting with a separate, fresh Panel checkout. Replace the archive preparation command with `bash "$KIT/tools/prepare-standalone.sh" "$KIT"`. The helper copies source files, so edits after that step need to be copied into the build checkout.
 3. Run the resync, frontend and Rust checks in the guide. The default Rust suite skips live tests. Use isolated services, disposable credentials and a test server for integration work.
 
 ## Submit changes

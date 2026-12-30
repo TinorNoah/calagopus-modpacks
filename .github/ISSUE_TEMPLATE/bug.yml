@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a reproducible issue with Calagopus Modpacks.
+body:
+  - type: markdown
+    attributes:
+      value: Please remove credentials, panel addresses, player names, UUIDs and private logs. Report vulnerabilities through the Security tab.
+  - type: textarea
+    id: versions
+    attributes:
+      label: What are you running?
+      description: Include extension, Panel, Wings, installation method, OS, Minecraft and loader versions where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the provider and public project or release IDs for catalog issues.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What happened and what did you expect?
+      description: Include any redacted error message. Mention whether files changed or a backup was created.
+    validations:
+      required: true
