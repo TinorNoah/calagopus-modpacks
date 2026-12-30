@@ -1,6 +1,19 @@
 # Calagopus Modpacks operator guide
 
-[Installation and requirements](README.md)
+[Install Calagopus Modpacks](README.md#install)
+
+## Installation help
+
+- **Wrong archive** · The upload expects `in_brainafk_modpacks.c7s.zip`. If you downloaded the full beta bundle, extract it once and upload the inner .c7s.zip. GitHub’s automatic source archives cannot be uploaded.
+- **Build failed** · In **Admin → Extensions**, open **View build logs**. Fix the first reported error before selecting **Retry build**. See [Calagopus troubleshooting](https://calagopus.com/docs/panel/extensions/installing-extensions#troubleshooting).
+- **Frontend missing** · Wait for compilation and restart, then reload the panel. For standalone installs, confirm the service runs the newly built executable. Custom egg navigation must include the `/modpacks` route.
+- **Catalog unavailable** · Check the hosting policy and provider settings. Test Modrinth first. Only CurseForge needs a key.
+
+Before using a real server, try an install and restore on a disposable server. Only install code you trust. Back up worlds separately. Undo restores managed files and leaves worlds, Java and loader settings in place.
+
+### Remove or roll back
+
+Wait for jobs to finish, clear any `MODPACKS_DAILY` schedule and resolve pending recovery records before removing the extension. Back up the panel, database and server files. On Docker heavy, remove the extension through **Admin → Extensions**, rebuild and restart if prompted. On a standalone installation, restore your previous executable and environment, then restart. Verify the panel starts and other extensions still load. Leave game files, worlds and backups intact.
 
 ## Install one mod
 

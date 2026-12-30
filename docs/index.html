@@ -19,7 +19,7 @@
 <div>
 <h1>One update list<br>for both catalogs.</h1>
 <p>Install Minecraft server packs and update mods from CurseForge and Modrinth together, right in Calagopus Panel.</p>
-<div class="actions"><a class="button" href="#install">Get the beta</a><a href="#tour">See how it works ↓</a></div>
+<div class="actions"><a class="button" href="#install">Install the beta</a><a href="#tour">See how it works ↓</a></div>
 <small>MIT license · Panel and Wings 1.2.11</small>
 </div>
 <img src="stack.svg" width="560" height="454" alt="">
@@ -36,9 +36,16 @@
 </section>
 <div class="install"><section id="install">
 <h2>Install the extension</h2>
-<p>Beta 0.32.1 targets Calagopus Panel and Wings 1.2.11. Standalone deployments require a panel rebuild. No additional Wings plugin is needed.</p>
-<div class="actions"><a class="button" href="https://github.com/TinorNoah/calagopus-modpacks/releases/download/v0.32.1/calagopus-modpacks-0.32.1.zip">Download 0.32.1 ZIP ↓</a><a href="https://github.com/TinorNoah/calagopus-modpacks#building-on-a-standalone-installation">Build instructions ↗</a></div>
-<details><summary>Which file should I use?</summary><p>Extract the release ZIP above and verify SHA256SUMS. It includes the .c7s.zip extension archive and the standalone helper. Build in a separate checkout before replacing a running panel.</p></details>
+<p>For Panel and Wings 1.2.11. Back up the panel and database before rebuilding. Install on the panel only.</p>
+<h3>Have an “Install extension” button?</h3>
+<ol>
+<li>Download the extension below. Keep it zipped.</li>
+<li>Open <b>Admin → Extensions → Install extension</b> and select the file. Choose <b>Rebuild extensions</b> if it’s pending.</li>
+<li>Wait for the build, restart if prompted, and refresh. Open <b>Modpacks</b> on a Minecraft server.</li>
+</ol>
+<div class="actions"><a class="button" href="https://github.com/TinorNoah/calagopus-modpacks/releases/download/v0.32.1/in_brainafk_modpacks.c7s.zip">Download .c7s.zip ↓</a><a href="https://github.com/TinorNoah/calagopus-modpacks/releases/tag/v0.32.1">Beta 0.32.1 release notes</a></div>
+<details><summary>No upload button on Docker?</summary><p>Check your admin permissions and whether web extension management is enabled. If you run the standard Docker image, follow the <a href="https://calagopus.com/docs/panel/extensions/switching-to-the-heavy-image">heavy image guide</a> first.</p></details>
+<details><summary>Running a standalone panel binary?</summary><p>Use the <a href="https://github.com/TinorNoah/calagopus-modpacks#install">standalone build instructions</a> for stock Panel 1.2.11. The helper downloads and builds a replacement executable. You decide when to switch.</p></details>
 <details><summary>Do I need an API key?</summary><p>Modrinth works without a key. For CurseForge, supply your own key in Admin → Extensions → CurseForge Modpacks → Configure.</p></details>
 <details><summary>What does Undo restore?</summary><p>Undo mod changes restores the previous mods and configuration. Back up worlds separately. Java and loader settings stay in place. Always test on a disposable server first.</p></details>
 </section></div>

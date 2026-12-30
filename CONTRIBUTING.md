@@ -4,9 +4,17 @@ Use Bun for JavaScript dependencies. Run `bun test tools` from the extension che
 
 ## Build from a checkout
 
-1. Clone this repository. Set `KIT` to the absolute path of your clone.
-2. Follow the [standalone build guide](README.md#manual-preparation), starting with a separate, fresh Panel checkout. Replace the archive preparation command with `bash "$KIT/tools/prepare-standalone.sh" "$KIT"`. The helper copies source files, so edits after that step need to be copied into the build checkout.
-3. Run the resync, frontend and Rust checks in the guide. The default Rust suite skips live tests. Use isolated services, disposable credentials and a test server for integration work.
+To test local changes instead of the published beta, run these commands from the extension repository root. Use a fresh workspace with the [standalone build prerequisites](README.md#install).
+
+```bash
+git clone --depth 1 --branch release-1.2.11 https://github.com/calagopus/panel.git ../panel-dev
+(cd ../panel-dev && bash "$OLDPWD/tools/prepare-standalone.sh" "$OLDPWD")
+bash tools/build-panel.sh ../panel-dev
+```
+
+The helper copies the extension. After edits, sync the changed files to `../panel-dev/backend-extensions/in_brainafk_modpacks` and rerun the build command. If you maintain additional extensions, include them and their frontend links in the prepared checkout before compilation. The build runs Calagopus’s registry generator and preserves only extensions included in that checkout. Use an isolated environment for testing.
+
+Run `SQLX_OFFLINE=true cargo test -p in_brainafk_modpacks --lib` inside the prepared Panel checkout. The default suite skips live tests.
 
 ## Submit changes
 

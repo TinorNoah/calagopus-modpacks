@@ -31,6 +31,8 @@ figure img{width:100%;border-radius:8px;box-shadow:0 8px 20px #112f4726}
 figcaption{margin-top:10px}
 .install{background:#eff8fb}
 #install{padding:75px 0;max-width:800px}
+#install li{margin-bottom:9px}
+#install ol{padding-left:1.4em}
 details{border-bottom:1px solid #bed5dd;padding:16px 0}
 summary{cursor:pointer;font-weight:700}
 footer span{margin-right:auto}
