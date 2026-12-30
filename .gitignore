@@ -1,0 +1,11 @@
+.env*
+node_modules/
+target/
+*.c7s.zip
+.DS_Store
+.brainafk-swap-*.json
+*.jar
+*.mrpack
+*.zip
+.brainafk-pack.json
+.cf-*/
