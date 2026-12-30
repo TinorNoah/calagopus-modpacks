@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calagopus Modpacks — Minecraft mods and server packs</title>
+<meta name="description" content="Manage CurseForge and Modrinth mods together in Calagopus Panel. Review updates, link migrated projects and restore mods and configuration from a single backup.">
+<meta property="og:image" content="https://tinornoah.github.io/calagopus-modpacks/banner.png">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header><nav>
+<a class="brand" href="./"><img src="mark.svg" width="36" height="38" alt="">Calagopus Modpacks</a>
+<a href="#tour">Tour</a><a href="#install">Install</a><a href="https://github.com/TinorNoah/calagopus-modpacks">GitHub ↗</a>
+</nav></header>
+<main>
+<div class="sky"><section class="hero">
+<div>
+<h1>One update list<br>for both catalogs.</h1>
+<p>Install Minecraft server packs and update mods from CurseForge and Modrinth together, right in Calagopus Panel.</p>
+<div class="actions"><a class="button" href="#install">Get the beta</a><a href="#tour">See how it works ↓</a></div>
+<small>MIT license · Panel and Wings 1.2.11</small>
+</div>
+<img src="stack.svg" width="560" height="454" alt="">
+</section></div>
+<section id="tour">
+<div><h2>Inside the Mods tab</h2>
+<p>Explore the screens from a Fabric 1.21.1 test server with 121 installed mods.</p>
+<div id="choices">
+<button aria-pressed="true" data-img="updates" data-alt="Update list with separate CurseForge and Modrinth labels">Check both catalogs<span>See which JARs have a newer stable release for your Minecraft version and loader. Identical downloads appear once.</span></button>
+<button aria-pressed="false" data-img="review" data-alt="Review of 20 files with one backup and one undo">Review a batch<span>Choose up to 20 updates. Review each replacement before applying. Undo restores mods and configuration together.</span></button>
+<button aria-pressed="false" data-img="link" data-alt="Balm project migration from CurseForge to Modrinth">Follow a project move<span>Choose the old and new project IDs. Check both authors before trusting the link. Future scans remember the replacement.</span></button>
+</div></div>
+<figure><a href="updates.png" target="_blank" rel="noopener"><img src="updates.png" alt="Update list with separate CurseForge and Modrinth labels"></a><figcaption>Open screenshot at full size ↗</figcaption></figure>
+</section>
+<div class="install"><section id="install">
+<h2>Install the extension</h2>
+<p>Beta 0.32.1 targets Calagopus Panel and Wings 1.2.11. Standalone deployments require a panel rebuild. No additional Wings plugin is needed.</p>
+<div class="actions"><a class="button" href="https://github.com/TinorNoah/calagopus-modpacks/releases/download/v0.32.1/calagopus-modpacks-0.32.1.zip">Download 0.32.1 ZIP ↓</a><a href="https://github.com/TinorNoah/calagopus-modpacks#building-on-a-standalone-installation">Build instructions ↗</a></div>
+<details><summary>Which file should I use?</summary><p>Extract the release ZIP above and verify SHA256SUMS. It includes the .c7s.zip extension archive and the standalone helper. Build in a separate checkout before replacing a running panel.</p></details>
+<details><summary>Do I need an API key?</summary><p>Modrinth works without a key. For CurseForge, supply your own key in Admin → Extensions → CurseForge Modpacks → Configure.</p></details>
+<details><summary>What does Undo restore?</summary><p>Undo mod changes restores the previous mods and configuration. Back up worlds separately. Java and loader settings stay in place. Always test on a disposable server first.</p></details>
+</section></div>
+</main>
+<footer><span>Independent community extension</span><a href="https://github.com/TinorNoah/calagopus-modpacks/blob/main/GUIDE.md">Operator guide</a><a href="https://github.com/TinorNoah/calagopus-modpacks/discussions">Discussions</a></footer>
+<script>
+const preview = document.querySelector('figure img');
+for (const button of document.querySelectorAll('#choices button')) {
+  button.onclick = () => {
+    document.querySelector('[aria-pressed=true]').setAttribute('aria-pressed', 'false');
+    button.setAttribute('aria-pressed', 'true');
+    preview.src = preview.parentElement.href = button.dataset.img + '.png';
+    preview.alt = button.dataset.alt;
+  };
+}
+</script>
+</body></html>

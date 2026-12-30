@@ -1,0 +1,50 @@
+*{box-sizing:border-box}
+body{margin:0;color:#122c43;font:17px/1.55 system-ui,sans-serif}
+a{color:inherit;font-weight:650;text-underline-offset:4px}
+a:hover{color:#006956}
+:focus-visible{outline:3px solid #b04b00;outline-offset:4px}
+section,nav,footer{width:min(1160px,90%);margin:auto}
+nav,footer,.actions,.brand{display:flex;align-items:center;gap:clamp(16px,3vw,38px)}
+nav,footer{padding:21px 0;font-size:16px}
+nav a{text-decoration:none}
+.brand{gap:10px;font-size:20px;font-weight:750;letter-spacing:-.35px;margin-right:auto}
+.sky,header{background:#def3fa}
+.hero,#tour{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:3%;padding:56px 0 78px}
+.hero img{width:100%;height:auto}
+h1,h2{letter-spacing:-.025em;line-height:1.05;margin:0;font-weight:760;text-wrap:balance}
+h1{font-size:clamp(40px,5vw,64px)}
+h2{font-size:clamp(34px,3.6vw,48px)}
+p{max-width:60ch;color:#395266}
+.hero p{font-size:clamp(18px,1.55vw,22px);max-width:42ch}
+.actions{margin:30px 0 20px;flex-wrap:wrap;font-size:16px}
+.button{display:inline-block;background:#122c43;color:white;text-decoration:none;padding:14px 24px;border-radius:9px;box-shadow:0 4px #38bc9d}
+.button:hover{background:#205474;color:white}
+small,figcaption,footer{color:#456175;font-size:14px}
+#tour{grid-template-columns:4fr 5fr;gap:7%;padding:82px 0}
+button{padding:17px 20px;width:100%;text-align:left;font:inherit;font-weight:740;color:inherit;background:none;border:0;border-left:4px solid #d9e6ee;cursor:pointer}
+button:hover{background:#f3f9fb}
+button[aria-pressed=true]{border-color:#09826d;background:#e5faf4}
+button span{display:block;font-size:16px;font-weight:400;color:#395266;margin-top:4px}
+figure{margin:0;text-align:center;min-width:0}
+figure a{display:grid;place-items:center;aspect-ratio:1.08;background:#e9f0f5;padding:4%;border-radius:16px;cursor:zoom-in}
+figure img{width:100%;border-radius:8px;box-shadow:0 8px 20px #112f4726}
+figcaption{margin-top:10px}
+.install{background:#eff8fb}
+#install{padding:75px 0;max-width:800px}
+details{border-bottom:1px solid #bed5dd;padding:16px 0}
+summary{cursor:pointer;font-weight:700}
+footer span{margin-right:auto}
+@media(max-width:830px){
+nav,footer{gap:14px;font-size:14px;flex-wrap:wrap}
+.brand{font-size:17px}
+.hero,#tour{display:flex;flex-direction:column;align-items:stretch;gap:30px;padding:32px 0}
+h1{font-size:clamp(34px,9.6vw,60px)}
+.hero img{width:min(100%,420px);margin:auto}
+.hero p{max-width:100%}
+#install{padding:46px 0}
+.actions{font-size:15px}
+.button{padding:13px 16px}
+button[aria-pressed=false] span{display:none}
+figure a{aspect-ratio:auto}
+}
+@media(max-width:550px){nav>a:not(.brand):not(:last-child){display:none}footer span{width:100%}}
